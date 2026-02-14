@@ -22,7 +22,7 @@ namespace Gun
             var bullet = _bulletSpawner.Create(this);
 
             if (bullet.TryGetComponent(out Rigidbody rigidbody))
-                rigidbody.AddForce(Vector3.forward * Force, ForceMode.Impulse);
+                rigidbody.AddForce(transform.forward * Force, ForceMode.Impulse);
             else
                 throw new System.Exception($"Bullet ({typeof(Bullet)}) doesn't have a rigidbody component");
                 

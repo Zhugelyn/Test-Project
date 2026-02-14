@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 13713074}
   - component: {fileID: 13713073}
   - component: {fileID: 13713072}
+  - component: {fileID: 13713075}
   m_Layer: 0
   m_Name: GameSystem
   m_TagString: Untagged
@@ -199,6 +200,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &13713075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13713071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c44067c65914aa64f83241b6537103eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EditorCursorLock
 --- !u!1 &19899208
 GameObject:
   m_ObjectHideFlags: 0
@@ -1810,13 +1823,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 603095100676093094, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919151871886101957, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1314102934776144608, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3010806701272625821, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
+      propertyPath: _fireRate
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3010806701272625821, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
+      propertyPath: <Force>k__BackingField
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 3230965922083384863, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.058
       objectReference: {fileID: 0}
     - target: {fileID: 3230965922083384863, guid: 6c679819d99a4384f9d0c5231d65c00f, type: 3}
       propertyPath: m_LocalPosition.y

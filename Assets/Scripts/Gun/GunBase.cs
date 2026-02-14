@@ -1,3 +1,4 @@
+using Gun.FireStrategy;
 using UnityEngine;
 
 namespace Gun
@@ -8,5 +9,6 @@ namespace Gun
         public float Damage { get; protected set; } = 10f;
 
         public abstract void Shoot();
+        public IFireStrategy FireStrategy { get; protected set; }
     }
 }

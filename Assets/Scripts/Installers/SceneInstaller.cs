@@ -46,7 +46,12 @@ namespace Installers
                 .AsSingle();
             
             Container.Bind<IGun>()
-                .To<SimpleGun>()
+                .To<MachineGun>()
+                .FromComponentInHierarchy()
+                .AsSingle();
+            
+            Container.Bind<IGun>()
+                .To<Pistol>()
                 .FromComponentInHierarchy()
                 .AsSingle();
 

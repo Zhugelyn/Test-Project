@@ -1,4 +1,3 @@
-using System;
 using Character;
 using UnityEngine;
 using Zenject;
@@ -7,7 +6,7 @@ public class CameraFollower : MonoBehaviour
 {
     [SerializeField]
     private Vector3 _offset;
-    
+
     private Camera _camera;
     private Player _player;
 
@@ -20,7 +19,8 @@ public class CameraFollower : MonoBehaviour
 
     private void LateUpdate()
     {
-        var cameraPosition = _player.GetPosition() + _offset;
-        _camera.transform.position = cameraPosition;
+        var t = _player.transform;
+        _camera.transform.position = t.position + t.rotation * _offset;
+        _camera.transform.rotation = t.rotation;
     }
 }
